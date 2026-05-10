@@ -1,0 +1,6 @@
+@Task0510_HostAddress = http://localhost:5296/swagger
+
+GET {{Task0510_HostAddress}}/StudentManagmentAPI/
+Accept: application/json
+
+###
